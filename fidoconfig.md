@@ -1436,7 +1436,7 @@ Syntax:
 Example:  
 `logEchoToScreen`
 
-Enable or disable log messages screen output. See also See [ScreenLogLevels](#ScreenLogLevels).
+Enable or disable log messages screen output. See also [ScreenLogLevels](#ScreenLogLevels).
 
 This statement cannot be repeated.
 
